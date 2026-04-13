@@ -1,5 +1,5 @@
 # 💫 About Me:
-Vivek Kapase<br>Software Engineer | Java & DSA Specialist<br><br>🔭 Working on: Scaling JanSetu, a digital identity ecosystem for informal sector workers.<br><br>🤝 Collaborating on: High-performance Java backends and scalable Full Stack systems.<br><br>🆘 Help with: Enterprise-level system design and distributed architecture.<br><br>🌱 Learning: Advanced DSA and low-level system optimization.<br><br>💬 Ask me: Java development, UIDAI/Gemini hackathons, or tech-for-good.<br><br>⚡ Fun fact: I solve complex bugs the way I solve chess puzzles—with total focus on the "optimal move."
+Vivek Kapase<br>Software Engineer | Java & DSA Specialist<br>🔭 Working on: Scaling JanSetu, a digital identity ecosystem for informal sector workers.<br>🤝 Collaborating on: High-performance Java backends and scalable Full Stack systems.<br>🆘 Help with: Enterprise-level system design and distributed architecture.<br>🌱 Learning: Advanced DSA and low-level system optimization.<br>💬 Ask me: Java development, UIDAI/Gemini hackathons, or tech-for-good.<br>⚡ Fun fact: I solve complex bugs the way I solve chess puzzles—with total focus on the "optimal move."
 
 
 ## 🌐 Socials:
